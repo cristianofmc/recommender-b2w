@@ -1,0 +1,33 @@
+data:
+https://github.com/americanas-tech/b2w-reviews01/blob/main/B2W-Reviews01.csv
+
+read the data:
+"make sure to mark only semicolon (;) as the delimiter and use double quotes (") as text qualifiers"
+in https://github.com/americanas-tech/b2w-reviews01/blob/main/README.md
+
+load the data to dataset:
+"DtypeWarning: Columns (0: product_id) have mixed types."
+https://pandas.pydata.org/docs/reference/api/pandas.errors.DtypeWarning.html
+
+normalize text:
+https://stackoverflow.com/questions/67228468/pandas-dataframe-column-value-conversion-from-string-to-binary
+
+
+folder structure:
+https://github.com/Chim-SO/mlops-template
+https://cookiecutter-data-science.drivendata.org/
+
+dropna:
+https://pandas.pydata.org/pandas-docs/version/1.5/reference/api/pandas.DataFrame.dropna.html
+
+
+drop_duplicates:
+https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop_duplicates.html
+
+trining:
+https://www.kaggle.com/code/parthplc/interview-building-recommendation-system-lightfm
+https://www.stepbystepdatascience.com/hybrid-recommender-lightfm-python
+https://www.kaggle.com/code/tariquepce/lightfm-hybrid-recommendation-system
+https://github.com/lyst/lightfm/issues/378
+https://youtu.be/9gBC9R-msAk
+https://youtu.be/mz92dTNQ8o4

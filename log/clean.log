@@ -1,0 +1,5 @@
+Process started at 1769567620.8971348
+Loading raw dataset data/raw/B2W-Reviews01.csv
+RAW: 132373
+After dedup: 130217
+Finished 1769567624.5324628 | total time 3.6353280544281006
